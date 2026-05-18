@@ -1,0 +1,69 @@
+{
+  "last_build_time": 1779082158379,
+  "last_update_time": 1779081852791,
+  "last_bal_toml_update_time": 1779080915471,
+  "distribution_version": "2201.13.4",
+  "last_modified_time": {
+    "currency_converter": 1779081764918
+  },
+  "last_build_options": {
+    "testReport": false,
+    "codeCoverage": false,
+    "skipTests": true,
+    "compilationOptions": {
+      "experimental": false,
+      "cloud": "",
+      "dumpGraph": false,
+      "dumpRawGraphs": false
+    }
+  },
+  "src_meta_info": [
+    {
+      "file": "/Users/gayanka/dev/wso2/test/currency-converter/main.bal",
+      "hash": "540715b60cc9057479d45f9545e7c481ea957ee422988fd34d86e1ca7f084d73",
+      "size": 2213,
+      "lastModifiedTime": 1779081764918
+    },
+    {
+      "file": "/Users/gayanka/dev/wso2/test/currency-converter/config.bal",
+      "hash": "34ed646aad67ae2b43f3ebc19b83b488a45b7a2312ae0eef16956e20db01f197",
+      "size": 102,
+      "lastModifiedTime": 1779080915471
+    },
+    {
+      "file": "/Users/gayanka/dev/wso2/test/currency-converter/connections.bal",
+      "hash": "3a90ee594c5a0df425180963af1a454483d1593ff73893d92c3575f9fed8fd01",
+      "size": 106,
+      "lastModifiedTime": 1779080915471
+    },
+    {
+      "file": "/Users/gayanka/dev/wso2/test/currency-converter/Ballerina.toml",
+      "hash": "edfe4b3b0b973fe42e50703d29c88ab2d32af87e04b4aa106321813c7149e47c",
+      "size": 96,
+      "lastModifiedTime": 1779080915471
+    }
+  ],
+  "target_exec_meta_info": {
+    "file": "/Users/gayanka/dev/wso2/test/currency-converter/target/backup/bin/currency_converter.jar",
+    "hash": "af92c77a24ac5d90eeffa387e99018c29e9d25fca5fcc1c752f8e0e1bedf819e",
+    "size": 53791008,
+    "lastModifiedTime": 1779082159137
+  },
+  "settings_meta_info": {
+    "file": "/Users/gayanka/.ballerina/Settings.toml",
+    "hash": "75c53e949a0ddd2eeba15a4549f16d1401632179d0f693c48b02be6f1210dd8e",
+    "size": 1311,
+    "lastModifiedTime": 1774517866962
+  },
+  "ballerina_toml_meta_info": {
+    "file": "/Users/gayanka/dev/wso2/test/currency-converter/Ballerina.toml",
+    "hash": "edfe4b3b0b973fe42e50703d29c88ab2d32af87e04b4aa106321813c7149e47c",
+    "size": 96,
+    "lastModifiedTime": 1779080915471
+  },
+  "imports": [
+    "ballerina/http",
+    "ballerina/log",
+    "ballerinax/redis"
+  ]
+}
